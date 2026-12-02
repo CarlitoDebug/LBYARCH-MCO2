@@ -67,4 +67,4 @@ Average kernel-only execution times across 20 runs for vector sizes $2^{20}$, $2
 
 ## Video Walkthrough (5–10 mins)
 
-> *Insert link to your 5–10 minute video demonstrating source code, compilation, and execution of the C and x86-64 programs here.*
+> [https://youtu.be/eaH-k3XArvQ]
