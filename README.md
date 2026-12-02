@@ -57,7 +57,7 @@ $$sdot = \sum_{i=1}^{n} a_i b_i = a_1 b_1 + a_2 b_2 + \dots + a_n b_n$$
 ## Screenshots
 
 ### C Kernel Output & Correctness Check
-https://github.com/CarlitoDebug/LBYARCH-MCO2/blob/27deb903445d285072061a90ec8fe74798a349e0/LBYARCH_MCO2/debug.jpg
+![image alt](https://github.com/CarlitoDebug/LBYARCH-MCO2/blob/27deb903445d285072061a90ec8fe74798a349e0/LBYARCH_MCO2/debug.jpg)
 
 ### x86-64 Assembly Kernel Output & Correctness Check
 > *Insert screenshot of x86-64 kernel output here (`![x86-64 Output](screenshots/asm_output.png)`).*
