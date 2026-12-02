@@ -23,7 +23,7 @@ $$sdot = \sum_{i=1}^{n} a_i b_i = a_1 b_1 + a_2 b_2 + \dots + a_n b_n$$
 
 ## Comparative Execution Time (20-Run Average)
 
-> *Replace the placeholder values below with your actual measured times from Debug and Release runs.*
+Average kernel-only execution times across 20 runs for vector sizes $2^{20}$, $2^{24}$, and $2^{28}$ ($2^{28}$ was used in place of $2^{30}$ to fit within system RAM).
 
 ### Debug Mode (`x64`)
 
@@ -40,7 +40,7 @@ $$sdot = \sum_{i=1}^{n} a_i b_i = a_1 b_1 + a_2 b_2 + \dots + a_n b_n$$
 | $2^{20}$ (1,048,576) | 0.983450 ms | 0.509430 ms | PASS |
 | $2^{24}$ (16,777,216) | 14.046395 ms | 16.007115 ms | PASS |
 | $2^{28}$ (268,435,456) | 339.050175 ms | 263.288475 ms | PASS |
-
+   
 ---
 
 ## Performance Analysis
@@ -61,6 +61,7 @@ $$sdot = \sum_{i=1}^{n} a_i b_i = a_1 b_1 + a_2 b_2 + \dots + a_n b_n$$
 
 ### x86-64 Assembly Kernel Output & Correctness Check
 ![image alt](https://github.com/CarlitoDebug/LBYARCH-MCO2/blob/3c03b1d7049daccff5d38f80da80aef658f1226b/LBYARCH_MCO2/release.jpg)
+
 
 ---
 
